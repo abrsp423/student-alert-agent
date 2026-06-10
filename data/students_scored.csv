@@ -1,0 +1,31 @@
+user_id,name,section,risk_level,score,not_started,in_progress,completed
+4e56be84-007e-4781-b482-56e2b64cdaa7,maddi RAKSHITH RATHAN Maddi,S-025,Critical,97.5,81,5,1
+a125766d-99fb-4b49-b197-67610ca122f2,Sk.Yasin,S-013,Critical,89.0,58,3,4
+10f7dc47-980b-4264-a7e3-9f1d65451b65,A.JEEVAN JOSHI,S-008,Critical,81.0,81,0,0
+57b03b76-0ed4-42e2-8238-25d25a0de91c,Sri Charan Neeli,S-025,Critical,78.5,38,10,8
+025b1678-4a9f-46a2-bc9e-0d58e133825a,Syed Sameer,S-012,Critical,72.0,65,2,2
+84974c9b-22b4-4f0f-9bcb-f5b670d8ca07,S Karthik Sharadha,S-005,High,69.5,50,1,0
+d34743fe-298b-4a20-9f6c-b78726e7e8ea,Vishwas Emmadi,S-017,High,68.5,29,24,11
+53ed2808-19c9-4ca4-a886-8409b8f3767a,Ujwala Sankala,S-013,High,65.5,41,3,14
+3953251f-a258-4a47-90bb-f969ffd53255,Vignan Anchetti,S-010,High,63.0,40,3,5
+4c79075b-a527-4ded-9880-087ee5c2a351,Dhanush Sri Harsha Vignesh Achanta,S-010,High,61.0,38,3,6
+6597871a-844c-4924-a307-d45aa979935b,Sandesh Dk,S-010,High,55.0,32,10,5
+f81ac43d-3ca6-46dd-a6f9-634025f33035,Shashi Allula,S-020,High,50.5,37,3,6
+765e21ae-b028-4d7a-babe-588791390867,Pavan Kumar,S-011,Medium,49.0,20,20,6
+b5e21d27-9e15-486b-8eef-9a46fafc0bbb,K.Adithya Vardhan Kappera,S-024,Medium,47.5,28,6,5
+e24ff1d3-847b-4e72-ba05-110a2f419e90,Manne phani,S-007,Medium,47.0,30,3,2
+4e41ff77-dcae-42e0-abac-f083f48a5324,Naresh Siliveri,S-001,Medium,46.0,46,0,0
+72312ea9-529c-41bf-8d28-b28f45225ce9,Dr.veerabhadra Babu,S-001,Medium,46.0,46,0,0
+01515e1c-3b8f-44c2-8d5c-e213071dcc8a,Rohith Rachuri,S-004,Medium,46.0,23,4,12
+ec6f3579-e2eb-4ff0-a979-9cbd4af7cb61,Md sahir,S-004,Medium,44.0,22,16,5
+31c7ea5a-16a6-4c7d-9e4a-7fbd5cf3f2fd,Thrishank Bussa,S-024,Medium,36.5,18,11,7
+c2fec94d-3de2-4d2e-b982-0a51e47a402e,Ram B,S-006,Medium,35.0,33,3,3
+a73be25b-8741-426c-ae7d-c42896be3a6e,Sama Kruthika Kadiyala,S-002,Medium,30.5,9,18,16
+6625084a-bbbd-4b82-a0d8-32a2054f3711,Siddartha Vadla,S-005,Low,29.5,1,33,7
+8192c903-2a47-4472-a793-b62a0fc460ba,Venkata Siddardha Cheemalamarri,S-020,Low,28.0,22,0,18
+3f9882c2-0494-4e4f-8c04-318bccf3dfb3,Jaswanth Buddepu Venkata,S-015,Low,27.0,9,21,23
+5ccaab09-b571-4a76-ad20-9683a6a56e93,Dhanasiri Raghavender Reddy,S-020,Low,24.0,15,6,18
+96794004-1e79-4a1d-b6a9-b8d6c2ef101f,Sushmanth B,S-001,Low,21.5,6,13,7
+bc97ca71-50ef-4689-afd9-bc476b27a316,Shreeyas Bandaru,S-022,Low,14.5,9,8,1
+a0752e17-54ea-44f9-ad44-59dcf901ab85,Siddhartha Anumula,S-001,Low,13.5,2,13,11
+770d30ec-143f-4422-be66-3d713eeef438,Sri Charan Chillale,S-022,Low,8.5,1,11,1
